@@ -1,0 +1,272 @@
+/* =========================
+   GLOBAL FONT & BODY
+   ========================= */
+
+/* Palette pulled from the brand reel:
+   --bg:          #F7EFE1  (warm ivory — the flower-photo backdrop)
+   --surface:     #EFE1C8  (soft warm parchment panel)
+   --surface-dark:#2A1A0E  (deep espresso — the "Do not" bold text)
+   --ink:         #2A1A0E  (near-black brown, primary text)
+   --gold:        #C9A97E  (champagne gold — the toast glasses)
+   --gold-soft:   #E8C98A  (candlelight highlight)
+   --blush:       #D98C7A  (rosewood — the carnations)
+   --muted:       #8A7060  (muted warm taupe)
+   --accent:      #6B3F1F  (amber rust — restaurant ambiance)
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Oswald:wght@200;300;400;600;700&family=Fira+Sans:wght@300;400&display=swap');
+
+:root {
+    --bg:           #F7EFE1;
+    --surface:      #EFE1C8;
+    --surface-dark: #2A1A0E;
+    --ink:          #2A1A0E;
+    --gold:         #C9A97E;
+    --gold-soft:    #E8C98A;
+    --blush:        #D98C7A;
+    --muted:        #8A7060;
+    --accent:       #6B3F1F;
+}
+
+body {
+    font-family: 'Oswald', Helvetica, sans-serif !important;
+    background-color: var(--bg);
+    background-image: radial-gradient(circle at 15% 0%, rgba(201, 169, 126, 0.12), transparent 45%),
+                       radial-gradient(circle at 85% 15%, rgba(217, 140, 122, 0.10), transparent 40%);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    color: var(--ink);
+}
+
+/* =========================
+   STEP 1 HEADLINE
+   ========================= */
+#step1-headline {
+    text-align: center;
+    padding-top: 60px;
+    font-size: clamp(20px, 4vw, 40px);
+    line-height: 1.3;
+    margin: 30px 0;
+}
+
+#step1-headline .step-number {
+    font-size: 0.85em;
+    color: var(--muted);
+    font-weight: 300;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-right: 8px;
+}
+
+#step1-headline .step-text {
+    font-size: 1.25em;
+    color: var(--surface-dark);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: none;
+}
+
+#subtext2 {
+    color: var(--muted);
+    font-family: 'Fira Sans', Helvetica, sans-serif !important;
+    font-weight: 300;
+}
+
+#openModal {
+    font-size: 31px;
+    color: var(--accent);
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif !important;
+}
+
+/* =========================
+   VIDEO SECTION
+   ========================= */
+#video-section {
+    display: flex;
+    justify-content: center;
+    padding: 0 10px;
+}
+
+.video-inner {
+    width: 100%;
+    max-width: 720px;
+}
+
+.video-embed {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    overflow: hidden;
+    border-radius: 6px;
+    border: 1px solid rgba(201, 169, 126, 0.35);
+    box-shadow: 0 18px 50px rgba(42, 26, 14, 0.18);
+}
+
+.video-embed iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* =========================
+   BUTTON
+   ========================= */
+#button-section {
+    text-align: center;
+    margin: 20px auto;
+    max-width: 640px;
+}
+
+.custom-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    margin: 20px auto;
+    width: fit-content;
+    max-width: 320px;
+
+    padding: 14px 32px;
+    font-family: 'Oswald', Helvetica, sans-serif !important;
+
+    color: var(--bg);
+    background-color: var(--surface-dark);
+    border: 1px solid var(--surface-dark);
+
+    border-radius: 2px;
+    text-decoration: none;
+    cursor: pointer;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    box-shadow: none;
+}
+
+.custom-button:hover {
+    background-color: transparent;
+    color: var(--surface-dark);
+    border-color: var(--gold);
+}
+
+#button1 {
+    font-weight: 600;
+    display: block;
+    font-size: clamp(16px, 2vw, 20px);
+}
+
+#button2 {
+    font-size: clamp(12px, 1.5vw, 14px);
+    margin-top: 5px;
+    display: block;
+    font-weight: 300;
+    color: inherit;
+    opacity: 0.7;
+    letter-spacing: 0.06em;
+    text-transform: none;
+}
+
+/* =========================
+   CALENDLY SECTION
+   ========================= */
+.custom-calendly-container {
+    max-width: 800px;
+    width: 90%;
+    margin: 50px auto;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.calendly-heading {
+    font-size: clamp(28px, 3vw, 44px);
+    font-family: 'Cormorant Garamond', serif !important;
+    font-weight: 400;
+    font-style: italic;
+    margin: 0 0 12px 0;
+    color: var(--accent);
+    letter-spacing: 0.01em;
+}
+
+.calendly-heading::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 1px;
+    margin: 16px auto 0;
+    background: var(--gold);
+}
+
+#calendly-heading {
+    font-weight: 400;
+    font-style: italic;
+}
+
+.calendly-subtext {
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--muted);
+    font-family: 'Fira Sans', Helvetica, sans-serif !important;
+    text-align: center;
+    margin: 0 0 10px 0;
+    font-weight: 300;
+}
+
+.custom-calendly-container {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.calendly-widget-wrapper {
+    width: 100%;
+    min-height: 750px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid rgba(201, 169, 126, 0.35);
+    background-color: var(--surface);
+}
+
+.calendly-inline-widget {
+    width: 100% !important;
+    min-width: 320px !important;
+    height: 750px !important;
+    min-height: 750px !important;
+}
+
+/* =========================
+   MOBILE OPTIMIZATION
+   ========================= */
+@media only screen and (max-width: 770px) {
+
+    .video-inner {
+        width: 100%;
+    }
+
+    .custom-button {
+        font-size: 16px;
+        padding: 12px 22px;
+    }
+
+    .custom-calendly-container {
+        width: 95%;
+    }
+
+    .calendly-subtext {
+        font-size: 16px;
+    }
+
+    .calendly-widget-wrapper {
+        min-height: 900px;
+    }
+
+    .calendly-inline-widget {
+        height: 900px !important;
+        min-height: 900px !important;
+    }
+}
